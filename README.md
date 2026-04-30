@@ -17,7 +17,7 @@ Official WordPress plugin for [PrivateStater](https://privatestater.com) — pri
 
 ## Installation
 
-1. Download the latest release ZIP from the [Releases page](https://github.com/gpdir16/privatestater-wordpress/releases).
+1. Download the latest release ZIP from the [Releases page](https://github.com/gpdir16/privatestater-for-wordpress/releases).
 2. In WordPress admin, go to **Plugins → Add New → Upload Plugin** and upload the ZIP.
 3. Activate the plugin.
 4. Go to **Settings → PrivateStater** and paste your website name from the [PrivateStater dashboard](https://privatestater.com/dashboard/*/*/project/settings).
@@ -38,4 +38,4 @@ GPL v2 or later — see [LICENSE](LICENSE).
 
 - Documentation: <https://privatestater.com/docs>
 - Email: hello@privatestater.com
-- Issues: <https://github.com/gpdir16/privatestater-wordpress/issues>
+- Issues: <https://github.com/gpdir16/privatestater-for-wordpress/issues>

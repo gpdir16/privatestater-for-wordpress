@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       PrivateStater
- * Plugin URI:        https://privatestater.com
+ * Plugin URI:        https://github.com/gpdir16/privatestater-for-wordpress
  * Description:       Privacy-friendly analytics, Captcha, and feedback widget for WordPress. Enter a website name and PrivateStater works on public-facing pages.
  * Version:           1.0.0
  * Requires at least: 5.8
