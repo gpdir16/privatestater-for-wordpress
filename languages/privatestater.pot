@@ -1,0 +1,114 @@
+# Copyright (C) 2026 PrivateStater
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: PrivateStater 1.0.0\n"
+"Report-Msgid-Bugs-To: hello@privatestater.com\n"
+"POT-Creation-Date: 2026-04-29T00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: PrivateStater 1.0.0\n"
+"X-Domain: privatestater\n"
+
+msgid "PrivateStater"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
+msgid "Paste the website name from the PrivateStater dashboard."
+msgstr ""
+
+msgid "Website name"
+msgstr ""
+
+msgid "Find this in your %s."
+msgstr ""
+
+msgid "PrivateStater dashboard"
+msgstr ""
+
+msgid "Analytics"
+msgstr ""
+
+msgid "Analytics runs automatically once a website name is set. PrivateStater collects page views, sessions, and click events without cookies."
+msgstr ""
+
+msgid "Open %s."
+msgstr ""
+
+msgid "Captcha"
+msgstr ""
+
+msgid "Captcha protection is opt-in. Turn on each form you want to protect — every toggle is off by default."
+msgstr ""
+
+msgid "Open %s settings."
+msgstr ""
+
+msgid "Feedback widget"
+msgstr ""
+
+msgid "The feedback widget runs automatically once a website name is set. A floating button appears on every page so visitors can send ratings, text, or screenshots. You can turn it off in the dashboard."
+msgstr ""
+
+msgid "Feedback"
+msgstr ""
+
+msgid "Contact Form 7"
+msgstr ""
+
+msgid "WordPress comments"
+msgstr ""
+
+msgid "Login & registration"
+msgstr ""
+
+msgid "Add the [privatestater_captcha] form tag to Contact Form 7."
+msgstr ""
+
+msgid "Require Captcha to post a comment."
+msgstr ""
+
+msgid "Require Captcha on login and registration forms."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Invalid website name. Use 1-64 characters: letters, numbers, underscore, or hyphen."
+msgstr ""
+
+msgid "PrivateStater provides privacy-friendly analytics, Captcha, and a feedback widget. Once you enter your website name, the script loads on public-facing pages automatically."
+msgstr ""
+
+msgid "PrivateStater is active on this site."
+msgstr ""
+
+msgid "Enter a website name below to start collecting analytics and showing the feedback widget."
+msgstr ""
+
+msgid "Resources"
+msgstr ""
+
+msgid "Open dashboard"
+msgstr ""
+
+msgid "Privacy policy"
+msgstr ""
+
+msgid "Questions? Email %s."
+msgstr ""
+
+msgid "Captcha verification failed. Please try again."
+msgstr ""
+
+msgid "Captcha verification failed. Please go back and try again."
+msgstr ""
+
+msgid "Captcha Required"
+msgstr ""
+
+msgid "<strong>Error:</strong> Captcha verification failed."
+msgstr ""

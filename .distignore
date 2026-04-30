@@ -1,0 +1,10 @@
+.git
+.gitignore
+.distignore
+.DS_Store
+.vscode
+*.zip
+build
+dist
+node_modules
+bun.lock
